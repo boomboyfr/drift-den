@@ -1,2 +1,0 @@
-@font-face{font-family:P;src:url(assets/font-title.woff2)}@font-face{font-family:S;src:url(assets/font-small.woff2)}
-*{margin:0;touch-action:none;user-select:none}body{height:100dvh;display:grid;place-items:center;background:#080c21;overflow:hidden}canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges;width:min(100vw,177.77778dvh);height:auto;outline:none}
