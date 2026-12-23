@@ -1,9 +1,11 @@
-const CACHE = 'drift-den-v1';
+const CACHE = 'drift-den-v4';
 const FILES = [
   './',
   './index.html',
   './styles.css',
   './js/game.js',
+  './js/drift_art.js',
+  './js/drift_bg.js',
   './manifest.json',
   './assets/cover.webp',
   './assets/scenes.webp',
